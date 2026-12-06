@@ -1,0 +1,21 @@
+KALALOGI v2.8.1 – TAUSTAFOTOD
+
+Pakett kasutab vaikimisi Wikimedia Commonsi päris loodusfotosid. Fotode baite ei saanud arenduskeskkonnas alla laadida, seetõttu laaditakse need veebist. Päevik töötab ka foto puudumisel.
+
+Kindlamaks internetita kasutamiseks salvesta need kaks JPEG-fotot siia samasse kausta ja laadi koos ülejäänud failidega GitHubi.
+
+1. Salvesta nimega background-sunrise.jpg
+https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Laanemaa_j%C3%A4rv_Orkj%C3%A4rve_looduskaitsealal.jpg/1280px-Laanemaa_j%C3%A4rv_Orkj%C3%A4rve_looduskaitsealal.jpg
+Foto: Laanemaa järv Orkjärve looduskaitsealal, Heino Ruiso, 2011.
+Allikas: https://commons.wikimedia.org/wiki/File:Laanemaa_j%C3%A4rv_Orkj%C3%A4rve_looduskaitsealal.jpg
+
+2. Salvesta nimega background-mist.jpg
+https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Uljaste_j%C3%A4rv_udus.jpg/1280px-Uljaste_j%C3%A4rv_udus.jpg
+Foto: Uljaste järv udus, Kalev Vask, 2009.
+Allikas: https://commons.wikimedia.org/wiki/File:Uljaste_j%C3%A4rv_udus.jpg
+
+Mõlemad fotod: Creative Commons Attribution-ShareAlike 3.0 Unported.
+https://creativecommons.org/licenses/by-sa/3.0/
+Autorid ja litsentsid on kirjas ka rakenduse seadetes. Fotod kuvatakse ekraanile sobivalt kärbituna, tumendatud värvikihi ja aeglase CSS-liikumisega; JPEG-faili ennast ei muudeta.
+
+Pärast avaldamist ava rakendus internetiühendusega ja vali kummagi foto stiil vähemalt üks kord, et rakendus saaks selle vahemällu salvestada. Vahemälu säilimine sõltub brauserist.

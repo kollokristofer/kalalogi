@@ -1,0 +1,79 @@
+/* KalaLogi 2.8 — one photographic landscape behind the whole application. */
+:root{--surface28:rgba(251,253,250,.89);--panel28:rgba(249,252,248,.94);--chrome28:rgba(15,39,42,.86);--outside28:#fff;--shade28:rgba(13,36,39,.32);--bg28:#526e70}
+html[data-theme=dark]{--surface28:rgba(18,37,44,.88);--panel28:rgba(18,36,42,.96);--chrome28:rgba(10,26,32,.90);--shade28:rgba(6,23,29,.46);--bg28:#142e36}
+html[data-bg-strength=high]{--surface28:rgba(251,253,250,.82);--shade28:rgba(13,36,39,.18)}
+html[data-theme=dark][data-bg-strength=high]{--surface28:rgba(18,37,44,.80);--shade28:rgba(6,23,29,.28)}
+html[data-bg-style=off]{--surface28:var(--surface);--panel28:var(--surface);--outside28:var(--blue)}
+html:not([data-bg-style=off]) body{background:var(--bg28)!important}
+body{isolation:isolate}
+.bg-scene.photo-scene28{position:fixed;inset:0;z-index:0;opacity:1!important;pointer-events:none;overflow:hidden;background:linear-gradient(155deg,#416665,#1b353f);transition:none}
+.bg-scene.photo-scene28::before,.bg-scene.photo-scene28::after{content:none!important;display:none!important}
+#landscape28{position:absolute;inset:-3%;width:106%;height:106%;max-width:none;object-fit:cover;object-position:50% 50%;animation:landscape28 40s ease-in-out infinite alternate;transform-origin:50% 45%}
+.photo-tint28{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,28,33,.25),transparent 30%,rgba(5,24,29,.13)),var(--shade28)}
+.photo-mist28{position:absolute;inset:22% -30% 30%;background:radial-gradient(ellipse at 30% 45%,#e0e9df21,transparent 58%);animation:mist28 23s ease-in-out infinite alternate;pointer-events:none}
+.photo-specks28{position:absolute;inset:0;background-image:radial-gradient(circle,#fff7 1px,transparent 2px);background-size:169px 211px;opacity:.22;animation:specks28 45s linear infinite}
+@keyframes landscape28{from{transform:scale(1) translate3d(0,0,0)}to{transform:scale(1.075) translate3d(-1.2%,.8%,0)}}
+@keyframes mist28{to{transform:translateX(19%) translateY(3%)}}
+@keyframes specks28{to{background-position:169px -211px}}
+html[data-motion=low] #landscape28{animation-duration:100s!important}html[data-motion=low] .photo-mist28,html[data-motion=low] .photo-specks28{display:none}
+html[data-motion=off] #landscape28{transform:none;animation:none!important}html[data-motion=off] .photo-mist28,html[data-motion=off] .photo-specks28{display:none}
+@media(prefers-reduced-motion:reduce){#landscape28{animation:none!important;transform:none}.photo-mist28,.photo-specks28{display:none}}
+html[data-bg-style=off] .photo-scene28{display:none!important}
+.top{background:var(--chrome28)!important;box-shadow:none;border-bottom:1px solid #ffffff20}
+.nav27{background:var(--panel28)!important;box-shadow:0 6px 24px #0001}
+.card,.rule-card,.trip,html[data-theme=dark] .card,html[data-theme=dark] .trip{background:var(--surface28);border-color:var(--line);box-shadow:0 4px 16px #081e2520}
+.card .card,.card .trip,.trip .card,.card .rule-card{background:var(--panel28)}
+.nav-sheet,dialog{background:var(--surface)!important}
+html:not([data-bg-style=off]) .page>h1,html:not([data-bg-style=off]) .page>.eyebrow,html:not([data-bg-style=off]) .page>p.muted,html:not([data-bg-style=off]) .page>.sectionhead h1,html:not([data-bg-style=off]) .page>.sectionhead .eyebrow,html:not([data-bg-style=off]) .home-intro h2,html:not([data-bg-style=off]) .rules-intro h1,html:not([data-bg-style=off]) .rules-intro p,html:not([data-bg-style=off]) .footer .footnote{color:#fff;text-shadow:0 1px 5px #071d20,0 1px 16px #071d20}
+/* No second image in the hero or summary: the real photo stays continuous. */
+.hero.hero27{min-height:0;padding:1.55rem 1.65rem;gap:.45rem;background:linear-gradient(95deg,#0d292da0,#123b3a36)!important;box-shadow:none;border:1px solid #e6f4ee33;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.hero27::before,.hero27::after{content:none!important;display:none!important}.hero27 h1{font-size:clamp(2rem,4vw,3.4rem);line-height:1.12;margin:0 0 .32rem}.hero27 .eyebrow{display:block;color:#f5dca9;text-shadow:0 1px 4px #0e2225}.hero27 p{font-size:.92rem;margin:.25rem 0 .65rem;color:#fff;text-shadow:0 1px 5px #071d20}
+.hero27 .hero-actions{margin-top:.25rem;gap:.55rem}.hero27 .hero-actions button{min-height:48px}
+.scene-strip{min-height:0;background:var(--surface28)!important;color:var(--blue);border:1px solid var(--line);padding:1rem 1.15rem;box-shadow:var(--shadow)}.scene-strip p{color:var(--muted)}.scene-strip .eyebrow{color:var(--green)}.scene-strip button{background:var(--soft)!important;color:var(--green)!important;border:1px solid var(--line)}
+.home-intro h2{font-weight:620}.compact-metrics .card{min-height:100px}.ring27>div{background:var(--panel28)}
+.photo-credits28{margin-top:1rem}.photo-credits28 summary{cursor:pointer;font-weight:600;color:var(--green)}.photo-credits28 p{margin:.5rem 0}
+.fish-dock28{display:none}.fish-shortcuts28{display:flex;gap:.35rem;flex-wrap:wrap;margin:.45rem 0 0}.fish-shortcuts28 button{font-size:.77rem;min-height:36px;padding:.3rem .6rem;border-radius:20px}
+#editor .fish .fields>div:first-child{grid-column:1/-1}
+#editor .fish,#editor .editor-fields27{background:var(--panel28)}
+#editor .active-panel{background:var(--panel28)!important}
+@media(max-width:949px){
+ .top{padding:calc(.48rem + env(safe-area-inset-top,0px)) 0 .48rem}.top .shell{padding-inline:.85rem}
+ main.shell{padding:.75rem .7rem 1rem!important}.nav27{background:var(--panel28)!important}.nav27 button{min-height:52px}
+ #landscape28{object-position:52% 50%}
+ .hero.hero27{padding:1rem .9rem;margin-bottom:.75rem;border-radius:16px;gap:.25rem}.hero27 h1{font-size:1.85rem}.hero27 .eyebrow{font-size:.62rem;margin-bottom:.25rem}.hero27 p{font-size:.82rem;margin:0 0 .2rem}.hero27 .hero-actions{display:grid;grid-template-columns:1.15fr 1fr;width:100%;margin-top:.5rem}.hero27 .hero-actions button{font-size:.82rem;min-height:50px}
+ .compact-metrics .card{min-height:0;padding:.65rem;gap:.15rem}.compact-metrics .metric-icon{width:26px;height:26px}.compact-metrics .metric-icon svg{width:17px;height:17px}.compact-metrics .metric{font-size:1.55rem}.home-intro{margin:.65rem 0 .5rem}.home-insights{gap:.5rem}.home-insights .ring-card27{padding:.65rem}.ring27{width:62px;height:62px}.rank-home{padding:.75rem!important}.scene-strip{margin:.6rem 0}.home-recent,.home-details{margin:.65rem 0}.footer .footnote{font-size:.72rem}
+ #editor>.card{padding:.7rem}.active-panel .sectionhead{align-items:flex-start}.active-panel #active-clock{font-size:2.8rem}.active-panel .actions{gap:.3rem}.active-panel .actions button{min-height:44px}.active-quick27 .actions{display:none}
+ html[data-page=editor][data-fishing=yes] .fish-dock28:not([hidden]){display:grid;grid-template-columns:1.5fr .85fr .9fr;gap:.4rem;position:fixed;bottom:calc(65px + env(safe-area-inset-bottom,0px));left:0;right:0;z-index:21;background:var(--panel28);border-top:1px solid var(--line);padding:.5rem .7rem;box-shadow:0 -4px 16px #0c212533}
+ .fish-dock28 button{min-height:48px;font-size:.86rem;padding:.45rem .25rem}
+ html[data-page=editor][data-fishing=yes] body{padding-bottom:calc(135px + env(safe-area-inset-bottom,0px))}
+ html[data-page=editor][data-fishing=yes] .notice-stack{bottom:calc(142px + env(safe-area-inset-bottom,0px))!important}
+ #editor .fish input,#editor .fish select,#editor input,#editor select{font-size:16px;min-height:46px}
+ #editor .fish .fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}#editor .fish .fields>.field:last-child{grid-column:1/-1}
+ .fish-shortcuts28 button{min-height:40px}
+}
+
+/* 2.8.1 — separate install page and independently adjustable dark photo contrast. */
+html[data-theme=dark][data-dark-photo=clear]{--shade28:rgba(6,23,29,.16)}
+html[data-theme=dark][data-dark-photo=clear][data-bg-strength=high]{--shade28:rgba(6,23,29,.08)}
+html[data-theme=dark][data-dark-photo=bright]{--shade28:rgba(6,23,29,.04)}
+html[data-theme=dark][data-dark-photo=calm]{--shade28:rgba(6,23,29,.38)}
+html[data-theme=dark][data-dark-photo=clear] #landscape28{filter:brightness(1.13) contrast(1.09) saturate(1.12)}
+html[data-theme=dark][data-dark-photo=bright] #landscape28{filter:brightness(1.27) contrast(1.12) saturate(1.20)}
+html[data-theme=dark][data-dark-photo=calm] #landscape28{filter:brightness(.93) contrast(1.04) saturate(.95)}
+html[data-theme=dark] .photo-tint28{background:linear-gradient(180deg,rgba(8,28,33,.12),transparent 30%,rgba(5,24,29,.07)),var(--shade28)}
+html[data-theme=dark][data-dark-photo=bright] .photo-tint28{background:var(--shade28)}
+html[data-theme=dark]:not([data-bg-style=off]) .nav27{background:rgba(15,32,39,.91)!important}
+html[data-theme=dark]:not([data-bg-style=off]) .top{background:rgba(10,26,32,.87)!important}
+.install-intro281{display:flex;align-items:center;gap:1rem;margin-bottom:1rem}.install-intro281 img{border-radius:16px;flex-shrink:0}.install-intro281 h2,.install-intro281 p{margin:0}.pwa-panel #pwa-install{min-height:50px;width:100%;max-width:320px}.pwa-panel #pwa-help{padding:.75rem;border-radius:12px;background:var(--soft)}.pwa-panel #pwa-help p{font-size:.92rem;margin:.5rem 0}.pwa-panel #pwa-help p:last-child{margin-bottom:0}
+@media(max-width:949px){.install-intro281{padding:1rem}.install-intro281 img{width:62px;height:62px}.pwa-panel #pwa-install{max-width:none}}
+
+/* 2.8.2 — one prominent installation shortcut, in the header. */
+.top #install-header282{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:44px;padding:.55rem .85rem;border:1px solid #d5e8dc80;background:#e4efdf!important;color:#163b35!important;white-space:nowrap;box-shadow:none;font-size:.88rem;font-weight:700;border-radius:12px;flex-shrink:0}
+.top #install-header282:hover{background:#f1f8eb!important}.top #install-header282 svg{width:20px;height:20px;flex:none}.top #install-header282[hidden]{display:none!important}
+@media(max-width:600px){.top #install-header282{padding:.4rem .55rem;font-size:.78rem;gap:.3rem}.top .theme-toggle{min-width:44px;min-height:44px}.top .brand strong{font-size:1.35rem}.top .brand .brand-mark{width:36px;height:36px}.top .brand{gap:.4rem}.top .header-actions{gap:.3rem}}
+@media(max-width:440px){.top #theme-label{display:none}.top .header-actions:has(#update-short27:not([hidden])) #install-header282 span{display:none}.top #install-header282{min-width:44px}}
+@media(max-width:350px){.top #install-header282 span{display:none}.top .brand strong{font-size:1.2rem}}
+@media(display-mode:standalone){.top #install-header282{display:none!important}}
+
+/* Modern two-tone wordmark; original symbol unchanged. */
+.top .brand strong{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:650;letter-spacing:-.035em;color:#f4efe4}.top .brand .wordmark-logi{color:#d8b77c}
