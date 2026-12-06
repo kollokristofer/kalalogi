@@ -1,5 +1,5 @@
-// KalaLogi v2.9.1 — only public app files, never personal journal data.
-const CACHE = 'kalalogi-shell-v2.9.1-' + self.registration.scope;
+// KalaLogi v2.9.6 — only public app files, never personal journal data.
+const CACHE = 'kalalogi-shell-v2.9.6-' + self.registration.scope;
 const PREFIX = 'kalalogi-shell-';
 const base = new URL(self.registration.scope);
 const url = p => new URL(p, base).href;
