@@ -1,0 +1,26 @@
+/* Compact fishing controls using the existing KalaLogi design tokens. */
+.smart34-strip{display:flex;align-items:center;gap:.45rem;justify-content:space-between;font-size:.78rem;margin:.1rem 0 .4rem}.smart34-strip button{min-height:40px;padding:.3rem .6rem;white-space:nowrap}.smart34-strip span{font-variant-numeric:tabular-nums}.smart34-details{border:1px solid var(--line);border-radius:12px;padding:.55rem .7rem;background:var(--panel28);margin:0 0 .45rem}.smart34-details summary{cursor:pointer;font-size:.82rem;font-weight:700;overflow-wrap:anywhere;min-height:24px}.smart34-grid,#env34-current{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem;margin:.45rem 0}.smart34-cell{display:grid;gap:.2rem;border:1px solid var(--line);border-radius:10px;padding:.5rem;min-width:0;font-size:.85rem}.smart34-cell small{font-size:.73rem;opacity:.85}.smart34-cell select{width:100%;min-width:0}.smart34-check{display:flex;align-items:center;gap:.6rem;min-height:42px;font-size:.85rem}.smart34-check input{width:20px;height:20px;flex:none;accent-color:#a78549}.smart34-extra{display:grid;grid-template-columns:1fr 1fr;gap:.4rem}.smart34-extra button{min-height:44px;font-size:.8rem;padding:.4rem}.smart34-summary{border:1px solid var(--line);border-radius:12px;padding:.75rem;margin:.65rem 0}.smart34-summary h3,.smart34-summary h4{margin:.5rem 0}.smart34-summary p{margin:.3rem 0}.smart34-bar{display:grid;grid-template-columns:3.3rem 1fr 2rem;align-items:center;gap:.5rem;font-size:.8rem;margin:.3rem 0}.smart34-track{background:var(--line);border-radius:6px;height:8px;overflow:hidden}.smart34-track i{display:block;height:100%;background:#a78549;border-radius:6px}.smart34-dialog{max-width:min(550px,calc(100% - 24px));max-height:90dvh;overflow:auto}.smart34-dialog .actions{flex-wrap:wrap}#wake34-status:empty{display:none}#editor button.ux31-fish:disabled{opacity:.42;cursor:not-allowed}#env34-current:empty{display:none}
+
+html[data-page=editor] .notice-stack{display:none!important}#trip-form button[type=submit]{scroll-margin-bottom:100px;}#sync34-home{margin:.25rem 0 .65rem;}
+
+/* v3.4.1: compact header only in the mobile browser, not the installed PWA. */
+@media (max-width: 700px) and (display-mode: browser) {
+  html[data-mobile-browser30] .top .toprow {gap:8px;align-items:center;flex-wrap:wrap;}
+  html[data-mobile-browser30] .top #brand-home30 {flex:0 0 auto;min-width:max-content;gap:6px;}
+  html[data-mobile-browser30] .top .header-actions {gap:5px;flex:0 0 auto;}
+  html[data-mobile-browser30] .top #install-header282 {width:44px;min-width:44px;min-height:44px;padding:0;gap:0;}
+  html[data-mobile-browser30] .top #install-header282 span {display:none;}
+  html[data-mobile-browser30] .top #account-open30 {min-width:44px;min-height:44px;justify-content:center;}
+  html[data-mobile-browser30] .top #account-open30 #cloud-head30 {white-space:nowrap;}
+  html[data-mobile-browser30] .top .theme-toggle {min-width:44px;min-height:44px;justify-content:center;}
+  html[data-mobile-browser30] .top .toprow:has(#update-short27:not([hidden])) {flex-wrap:wrap;}
+  html[data-mobile-browser30] .top .toprow:has(#update-short27:not([hidden])) .header-actions {flex-wrap:wrap;}
+}
+@media (max-width: 365px) and (display-mode: browser) {
+  html[data-mobile-browser30] .top #account-open30 #cloud-head30 {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
+  html[data-mobile-browser30] .top #account-open30 {width:44px;padding:0!important;gap:0;}
+}
+/* The offline account label is longer; keep its button compact on narrow screens. */
+@media (max-width: 440px) and (display-mode: browser) {
+  html[data-mobile-browser30] .top .theme-toggle #theme-label {display:none;}
+}

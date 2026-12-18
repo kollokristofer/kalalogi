@@ -1,0 +1,13 @@
+KALALOGI V3.4 – SMART FISHING · TEST
+
+Aluseks töötav v3.3. Supabase’i projekti URL, avalik võti, kasutajakontod, profiil ning salvestusvõtmed jäid samaks. Uusi SQL-tabeleid pole vaja. Päeviku versioon 1 säilib; uued väljad on valikulised.
+
+Testi enne laiemat kasutamist. Tee olemasolevast päevikust JSON-varukoopia. Kohalik index.html sobib vaate ja kiirsisestuse prooviks, päris sisselogimine, GPS, ilmapäringud, PWA ja sünkroonimine testi HTTPS-i kaudu. GitHubi üleslaadimisel kopeeri juurkausta ZIP-i sisu; säilita olemasolevad background-mist.jpg ja background-sunrise.jpg. Vana töötav versioon jääb GitHubi ajalukku. Kui PWA ei uuene kohe, sulge ja ava äpp, vajadusel kasuta rakenduse uuendamise võimalust; ära kustuta brauseri andmeid.
+
+Nutikas püük: GPS ja ilm on vaikimisi väljas. Luba eraldi Seaded > Nutikas püük või aktiivse püügi ilmakaardis. Automaatne GPS töötab nähtava aktiivse püügi ajal, kui brauser lubab. Saagile lisatakse kuni 30 sekundi vanune GPS-punkt, kui see on saadaval; muidu salvestub kala ilma punktita. GPS-i täpne asukoht salvestub päevikusse ja kontoga pilve. Ilmapäringus saadetakse Open-Meteole ümardatud koordinaadid (0,01 kraadi), teenus näeb ka võrguühenduse IP-d. Kaardi taust kasutab senist OpenStreetMapi teenust.
+
+Ilm: Open-Meteo, https://open-meteo.com/ ; andmelitsents CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Tasuta API on mitteäriliseks kasutuseks, alla 10 000 päringu päevas, alla 5000 tunnis ja alla 600 minutis. Enne kommertskasutust vali sobiv litsents/teenus. Ilm on mudelipõhine hinnang, mitte veekogu mõõtmine. Kuufaas on astronoomilise tsükli ligikaudne arvutus. Ilma püütakse laadida alguses, iga 30 minuti tagant nähtavas aktiivses vaates ja lõpetamisel, kui tingimused lubavad. Väga värsket ilma ei küsita lõpetamisel uuesti; kui kokkuvõte suletakse enne vastust, võib lõpunäit puududa. Võrgu/GPS-i puudumine ei blokeeri saaki. Ekraani ärkvel hoidmine on seadme toetusest sõltuv ja kasutaja valik.
+
+Testitud: Playwrighti kohalik simuleeritud 320/390 px kiirsisestamine ja taastamine; 390/1366 px simuleeritud GPS, ilm, paus, kiirvalik, wake lock, kaardipunktid ja hilisem muutmine. Päris võrgu, OAuthi, GPS-i, telefoni ärkvel hoidmise, teenindustöötaja ning pilvesünkroonimise integratsioonitest vajab HTTPS-keskkonda. Sünkroonimine jätkub pärast püügivaate sulgemist nagu v3.3-s.
+
+V3.4.1: telefoni brauseri päises on paigaldusnupp kompaktse ikoonina; kitsal ekraanil ka kontonupp. Paigaldatud äpi ja arvutivaate kujundus ning andmed on muutmata. Uuendatud teenindustöötaja vahemälu nimi.
