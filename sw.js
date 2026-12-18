@@ -1,9 +1,9 @@
-// KalaLogi v3.0-beta.1 — only public app files, never personal journal data.
-const CACHE = 'kalalogi-shell-v3.0-beta.1-' + self.registration.scope;
+// KalaLogi v3.2 — only public app files, never personal journal data.
+const CACHE = 'kalalogi-shell-v3.2-cloud-' + self.registration.scope;
 const PREFIX = 'kalalogi-shell-';
 const base = new URL(self.registration.scope);
 const url = p => new URL(p, base).href;
-const SHELL = ['index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png','design27.css','design28.css','design286.css','welcome30.css','cloud-config.js','cloud30.js','welcome-fishing.webp','map286.js','scene-lake.svg','scene-night.svg','scene-underwater.svg','scene-depth.svg'].map(url);
+const SHELL = ['index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png','design27.css','design28.css','design286.css','welcome30.css','ux31.css','cloud-config.js','cloud30.js','welcome-fishing.webp','map286.js','scene-lake.svg','scene-night.svg','scene-underwater.svg','scene-depth.svg'].map(url);
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL.map(u => new Request(u,{cache:'reload'})))));
 });

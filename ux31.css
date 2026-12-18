@@ -1,0 +1,22 @@
+/* KalaLogi v3.1 — focused, one-handed fishing mode. */
+#editor .ux31{margin:.5rem 0 0;padding:0;border:0;background:transparent!important;box-shadow:none;display:grid;gap:.65rem;}
+#editor .ux31[hidden],#editor #trip-form[hidden],.ux31 [hidden]{display:none!important}
+.ux31-top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 1rem;border:1px solid var(--line);border-radius:16px;background:var(--panel28);}
+#editor .ux31 #active-clock{font-size:clamp(1.7rem,5vw,2.4rem);font-variant-numeric:tabular-nums;line-height:1.15;}
+.ux31-total{display:flex;align-items:center;flex-direction:column;text-align:center;min-width:5rem;line-height:1.2;}.ux31-total strong{font-size:2rem;font-variant-numeric:tabular-nums;}.ux31-total span{font-size:.77rem;}
+.ux31 h2{margin:.5rem 0 .25rem;font-size:1.25rem}.ux31-hint{margin:.2rem 0 .65rem;font-size:.86rem;}
+.ux31-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;}
+#editor button.ux31-fish{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto;align-items:center;justify-items:start;gap:.18rem .4rem;min-height:84px;padding:.65rem .8rem;border:1px solid var(--line);border-radius:14px;background:var(--panel28);color:var(--ink);box-shadow:none;touch-action:manipulation;text-align:left;}
+#editor button.ux31-fish:active{transform:scale(.97);filter:brightness(.93)}
+.ux31-fish .glyph{width:24px;height:24px;color:#a78549;grid-column:1;grid-row:1;}.ux31-name{grid-row:2;grid-column:1;font-size:1rem;overflow-wrap:anywhere;}.ux31-plus{grid-column:2;grid-row:1;font-size:1.5rem;font-weight:800;color:#a78549;}.ux31-n{grid-column:2;grid-row:2;font-size:.75rem;white-space:nowrap;opacity:.8;}
+html[data-theme=dark] .ux31-plus,html[data-theme=dark] .ux31-fish .glyph{color:#e1c28e;}
+.ux31-feedback{display:flex;align-items:center;justify-content:space-between;gap:.5rem;min-height:46px;font-size:.85rem;margin:.25rem 0;}.ux31-feedback span{flex:1;min-width:0;}.ux31-feedback button{flex:none;min-height:42px;font-size:.8rem;padding:.35rem .65rem;}.ux31-feedback button:disabled{opacity:.45;}
+.ux31-full{width:100%;min-height:46px;margin:.25rem 0;touch-action:manipulation;}.ux31-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem;margin:.4rem 0 0;}.ux31-tools button{min-height:44px;font-size:.85rem;padding:.4rem .3rem;}.ux31 #ux31-gps-status:empty{display:none;}.ux31-finish{margin-top:.65rem;min-height:52px;}.ux31-discard{display:block;margin:.2rem auto;font-size:.76rem;min-height:36px;border:0!important;background:transparent!important;opacity:.8;}
+.ux31-other{padding:.75rem;border:1px solid var(--line);border-radius:12px;margin:.5rem 0;}.ux31-other-row{display:flex;gap:.4rem;align-items:stretch;margin:.35rem 0;}.ux31-other-row input{min-width:0;flex:1;}.ux31-other-row button{flex:none;}.ux31-all-species{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.3rem;max-height:210px;overflow:auto;}.ux31-all-species button{min-height:44px;padding:.25rem;overflow-wrap:anywhere;font-size:.8rem;}
+.ux31-summary-row{display:flex;justify-content:space-between;align-items:center;padding:.7rem .8rem;border-bottom:1px solid var(--line);}.ux31-breakdown{border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:.6rem 0;}.ux31-breakdown>p{padding:.8rem;margin:0;}.ux31-summary-row:last-child{border-bottom:0}.ux31-rule-details{padding:.6rem;border:1px solid var(--line);border-radius:10px;}.ux31-rule-details summary{cursor:pointer;}.ux31-rule-details label{display:block;margin-top:.5rem;}
+#editor .ux31 #active-save-status{margin:0;font-size:.75rem;}
+@media(max-width:600px){.ux31-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.ux31-fish .ux31-name{font-size:.92rem;}.ux31-fish .ux31-n{font-size:.7rem;}#editor button.ux31-fish{min-height:72px;padding:.45rem .65rem;}.ux31-hint{font-size:.8rem;}.ux31-top{padding:.55rem .8rem;}.ux31 .ux31-all-species{grid-template-columns:repeat(2,minmax(0,1fr));}html[data-page=editor][data-fishing=yes] body{padding-bottom:calc(78px + env(safe-area-inset-bottom,0px));}html[data-page=editor][data-fishing=yes] .notice-stack{bottom:calc(84px + env(safe-area-inset-bottom,0px))!important;}#editor #editor-title{font-size:1.25rem;margin:.25rem 0 .5rem;}}
+#editor button.ux31-fish{color:var(--blue)}
+#editor .ux31 #ux31-photo-status:empty{display:none}
+html[data-page=editor][data-fishing=yes] .notice-stack{display:none!important}
+#editor .ux31 button{scroll-margin-bottom:95px;scroll-margin-top:12px;}
