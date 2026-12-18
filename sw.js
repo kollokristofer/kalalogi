@@ -1,9 +1,9 @@
-// KalaLogi v2.9.6 — only public app files, never personal journal data.
-const CACHE = 'kalalogi-shell-v2.9.6-' + self.registration.scope;
+// KalaLogi v3.0-beta.1 — only public app files, never personal journal data.
+const CACHE = 'kalalogi-shell-v3.0-beta.1-' + self.registration.scope;
 const PREFIX = 'kalalogi-shell-';
 const base = new URL(self.registration.scope);
 const url = p => new URL(p, base).href;
-const SHELL = ['index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png','design27.css','design28.css','design286.css','map286.js','scene-lake.svg','scene-night.svg','scene-underwater.svg','scene-depth.svg'].map(url);
+const SHELL = ['index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png','design27.css','design28.css','design286.css','welcome30.css','cloud-config.js','cloud30.js','welcome-fishing.webp','map286.js','scene-lake.svg','scene-night.svg','scene-underwater.svg','scene-depth.svg'].map(url);
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL.map(u => new Request(u,{cache:'reload'})))));
 });
@@ -40,6 +40,7 @@ self.addEventListener('fetch', event => {
   if(req.method !== 'GET') return;
   if(PHOTO_URLS.includes(u.href)){event.respondWith(photoResponse(req));return;}
   if(u.origin !== base.origin) return;
+  if(u.href===url('cloud-config.js')){event.respondWith((async()=>{const cache=await caches.open(CACHE);try{const r=await fetch(req,{cache:'no-store'});if(r.ok){await cache.put(req,r.clone());return r;}}catch{}return (await cache.match(req))||Response.error();})());return;}
   if(req.mode === 'navigate' && (u.pathname === base.pathname || u.pathname === new URL('index.html',base).pathname)) {
     event.respondWith((async () => (await (await caches.open(CACHE)).match(url('index.html'))) || fetch(req))());
   } else if (SHELL.includes(u.href)) {

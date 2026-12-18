@@ -19,3 +19,10 @@ https://creativecommons.org/licenses/by-sa/3.0/
 Autorid ja litsentsid on kirjas ka rakenduse seadetes. Fotod kuvatakse ekraanile sobivalt kärbituna, tumendatud värvikihi ja aeglase CSS-liikumisega; JPEG-faili ennast ei muudeta.
 
 Pärast avaldamist ava rakendus internetiühendusega ja vali kummagi foto stiil vähemalt üks kord, et rakendus saaks selle vahemällu salvestada. Vahemälu säilimine sõltub brauserist.
+
+v3.0 test – uus tervitusfoto ja lisavalik rakenduse taustaks
+Fail: welcome-fishing.webp (kasutaja üles laaditud originaalfail, muutmata)
+Autor: Vilius Liulys, Serene Morning Fishing by Misty Lake
+Allikas: https://www.pexels.com/photo/serene-morning-fishing-by-misty-lake-30991734/
+Litsents: https://www.pexels.com/license/
+Foto on taustana, mitte kaubamärgi osana. Fotol olev inimene ei esinda ega toeta KalaLogit.
